@@ -1,0 +1,10 @@
+company_name,domain,employees,industry,city,country,description,linkedin_url
+Rechnungswerk Software,rechnungswerk.example,201-500,Software Development,Cologne,Germany,"Cloud invoicing software for small and medium-sized businesses. More than 3,000 companies use the subscription, with onboarding and phone support included.",
+Schichtplan Pro,https://www.schichtplan-pro.example/de,51-200,Software Development,Leipzig,Germany,"SaaS for shift planning in retail and logistics. Sold as a monthly subscription to 800 business customers.",
+Kontaktfabrik CRM,kontaktfabrik.example,51-200,Software Development,Stuttgart,Germany,"Provider of CRM software for medium-sized companies. Sales, service and contact management in one system.",
+Autohaus Systeme Nord,autohaus-systeme.example,201-500,Software Development,Bremen,Germany,"Dealer management software for car dealerships. Part of the Nordlicht Software Group.",
+Schichtplan Pro GmbH,schichtplan-pro.example,51-200,Software Development,Leipzig,Germany,Second entry for the same company.,
+Birkenhof Cloud,birkenhof-cloud.example,51-200,Software Development,Hamburg,Germany,Subscription software for hotels. Already a customer.,
+Lagerblick,,51-200,Software Development,Dortmund,Germany,Warehouse software with a missing domain.,
+Grosswerk IT,grosswerk.example,"5,001-10,000",Software Development,Munich,Germany,Enterprise software with offices in 30 countries.,
+Alpenticket,alpenticket.example,51-200,Software Development,Vienna,Austria,Ticketing software for event organisers.,
