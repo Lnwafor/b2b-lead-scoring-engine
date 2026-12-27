@@ -4,6 +4,10 @@ An n8n workflow that takes a company list, removes the rows a sales team should 
 
 Built to show how a manual sales operations step (checking a company list row by row and deciding who to call first) becomes a short, reviewable automation.
 
+## Demo video
+
+[Watch the 72-second demo on Loom](https://www.loom.com/share/0373fd7a6f294efa93a5cb6d6ee4a997)
+
 ## What it does
 
 1. A user uploads a CSV of companies through an n8n form. I built my list in Clay.
